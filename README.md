@@ -10,7 +10,7 @@ Manual waste sorting is inefficient and error-prone. This project leverages comp
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -21,7 +21,7 @@ Manual waste sorting is inefficient and error-prone. This project leverages comp
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 - **Labelling tool:** Roboflow
 - **Format:** YOLOv8 (bounding box annotations)
@@ -32,7 +32,7 @@ Manual waste sorting is inefficient and error-prone. This project leverages comp
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -64,7 +64,7 @@ results = model.predict(source="your_image.jpg", show=True)
 
 ---
 
-## 🏋️ Training
+## Training
 
 Training was conducted on **Google Colab** using a free GPU runtime.
 
@@ -79,11 +79,11 @@ model.train(
 )
 ```
 
-📓 Full training notebook: [Google Colab](https://colab.research.google.com/drive/1BHvEug4MZZy5BuOy7GUOxIh7ZQ7SYqtZ)
+Full training notebook: [Google Colab](https://colab.research.google.com/drive/1BHvEug4MZZy5BuOy7GUOxIh7ZQ7SYqtZ)
 
 ---
 
-## 📊 Results
+## Results
 
 > *(Update this section after evaluating your model)*
 
