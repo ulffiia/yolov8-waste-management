@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['b3', 'inorganic', 'organic']
+
+roboflow:
+  workspace: ulfias-workspace
+  project: yolo_waste_training
+  version: 5
+  license: Private
+  url: https://app.roboflow.com/ulfias-workspace/yolo_waste_training/5
